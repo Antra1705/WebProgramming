@@ -1,10 +1,18 @@
 body {
-  text-align: centre;
-  background-colour: lavender;
+  text-align: center;
+  background-color: lightsteelblue;
 }
+
 h1 {
-  color: violet;
+  color: navy;
 }
 h2 {
-  color: purple;
+  color: navy;
+}
+p {
+  font-size: 18px;
+  color: rgb(9, 9, 68);
+}
+hr {
+  border: 1px solid navy;
 }
